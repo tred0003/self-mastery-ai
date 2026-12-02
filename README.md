@@ -1,6 +1,6 @@
 # Self Mastery: the AI layer
 
-The AI parts of **Self Mastery**, a personal habit-tracking app I built and use every day: an iOS app (Expo/React Native) and a Flask backend on AWS Lightsail, in daily use since April 2026.
+The AI parts of **Self Mastery**, a personal habit-tracking app I built and use every day: an iOS app (Expo/React Native) and a Flask backend on AWS Lightsail.
 
 The full app is private because it holds my own journal, health and family data. This repo pulls out **every piece that calls a model**, with the personal data removed, and adds a small demo backend so the agent runs on its own. There's no audio or real data in here, and every test runs offline against a scripted fake Claude client.
 
